@@ -9,8 +9,8 @@ from telegram import Update, Document
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
 # ─── CONFIG ──────────────────────────────────────────────
-API_BASE = "https://unruly-stripe-checker-production-xxxx.up.railway.app/stipeauth"  # Original endpoint
-API_STRIPE1 = "https://unruly-stripe-checker-production-xxxx.up.railway.app/stripe1"  # New DirectRelief endpoint
+API_BASE = "https://stripe-auth-api.up.railway.app/stipeauth"  # Original endpoint
+API_STRIPE1 = "https://stripe-auth-api.up.railway.app/stripe1"  # New DirectRelief endpoint
 
 MAX_WORKERS = 3
 MAX_MCHK = 10
